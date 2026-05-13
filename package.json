@@ -4,7 +4,7 @@
   "description": "Math Calculator MCP connector for Claude — deployed on Vercel",
   "type": "module",
   "scripts": {
-    "dev": "vercel dev",
+    "dev": "node api/mcp.js",
     "deploy": "vercel --prod"
   },
   "dependencies": {
